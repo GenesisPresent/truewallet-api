@@ -1,4 +1,3 @@
-✅
 # 🧧 TrueMoney Voucher API (Python / FastAPI)
 
 <p align="center">
